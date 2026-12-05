@@ -153,6 +153,8 @@ const featuresSchema = z
     public_stats: z.boolean().nullable().optional(),
     // Likewise for the public OpenInfra page (/openinfra).
     openinfra: z.boolean().nullable().optional(),
+    // Likewise for the docs MCP server (POST /v1/docs/mcp).
+    docs_mcp: z.boolean().nullable().optional(),
     // Likewise for research consent at sign-up (`signup_research_consent`).
     research_consent: z.boolean().nullable().optional(),
     // The other way round: organizations are on, and the gateway sends this

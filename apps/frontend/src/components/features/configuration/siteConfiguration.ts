@@ -9,7 +9,7 @@
  * - `site.public_base_url` and `site.support_email`: what the public pages and
  *   backend-produced content show, unless the `SITE_*` settings override them.
  * - `features.*`: switches. `public_signup`, `rag` and `organizations` are on
- *   unless set to `false`; `public_stats` and `openinfra` are off unless set to
+ *   unless set to `false`; `public_stats`, `openinfra` and `docs_mcp` are off unless set to
  *   `true`. A switch at its default leaves the key out, or keeps the explicit
  *   default the document already had.
  * - `accounting.currency`: the ledger currency the gateway expects. The backend
@@ -39,7 +39,13 @@ export interface FeatureDefinition {
   hint: string;
 }
 
-export type FeatureKey = 'public_signup' | 'organizations' | 'rag' | 'public_stats' | 'openinfra';
+export type FeatureKey =
+  | 'public_signup'
+  | 'organizations'
+  | 'rag'
+  | 'public_stats'
+  | 'openinfra'
+  | 'docs_mcp';
 
 export const FEATURES: readonly FeatureDefinition[] = [
   {
@@ -71,6 +77,12 @@ export const FEATURES: readonly FeatureDefinition[] = [
     label: 'OpenInfra fleet page',
     defaultOn: false,
     hint: 'Publishes the GPU fleet and engine metrics OpenInfra reporters collect at /openinfra. Collecting needs only OPENINFRA_INGEST_TOKEN.',
+  },
+  {
+    key: 'docs_mcp',
+    label: 'Docs MCP server',
+    defaultOn: false,
+    hint: 'Serves the developer documentation to MCP clients at POST /v1/docs/mcp, without authentication.',
   },
 ];
 

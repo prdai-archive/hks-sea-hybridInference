@@ -59,6 +59,9 @@ class DistributionFeatures(_ManifestModel):
     # collect at /openinfra (GET /public-openinfra and its history). None and
     # False keep them private; collecting needs only OPENINFRA_INGEST_TOKEN.
     openinfra: bool | None = None
+    # Opt-in: serve the developer docs as an MCP server at POST /v1/docs/mcp.
+    # None and False keep it off.
+    docs_mcp: bool | None = None
     # Opt-out: organizations (Admin -> Organizations, the organization console,
     # and an account's organization). None and True keep them on; False turns
     # them off, and is refused while an organization exists.

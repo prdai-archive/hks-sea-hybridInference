@@ -34,6 +34,7 @@ from .routers import (
     billing,
     compat,
     completions,
+    docs_mcp,
     embeddings,
     files,
     handoff,
@@ -192,6 +193,7 @@ def create_app() -> FastAPI:
     app.include_router(site_updates.router)
     app.include_router(public_stats.router)
     app.include_router(openinfra.router)
+    app.include_router(docs_mcp.router)
     app.include_router(compat.router)
     app.include_router(billing.router)
     app.include_router(admin.router)

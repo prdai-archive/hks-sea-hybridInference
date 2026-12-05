@@ -83,6 +83,10 @@ each feature below; its **JSON** view shows the whole document.
 - `features.openinfra: true` publishes, at `/openinfra`, the GPU fleet and
   engine metrics that OpenInfra reporters collect. Collecting is the separate
   `OPENINFRA_INGEST_TOKEN` setting; see [OpenInfra](openinfra.md).
+- `features.docs_mcp: true` serves this developer documentation to MCP
+  clients at `POST /v1/docs/mcp`, without authentication, as three tools that
+  list, search and read its pages. The backend image bundles the pages; the
+  `DOCS_MCP_DIR` setting points the server at another directory of Markdown.
 - `features.public_stats: true` publishes usage statistics. Schedule
   `python -m serving.analytics.public_stats` with the backend's environment,
   `DB_*` and `BACKEND_EXTENSIONS` included (for example through

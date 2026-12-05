@@ -1839,6 +1839,11 @@ _STATIC_ENTRIES: tuple[ConfigEntry, ...] = (
         "Documentation source the ingest tool reads. Empty uses the distribution overlay's.",
     ),
     ConfigEntry(
+        "DOCS_MCP_DIR",
+        "integrations",
+        "Developer docs the docs MCP server reads. Empty uses the docs bundled with the gateway.",
+    ),
+    ConfigEntry(
         "RAG_CHUNK_MAX_CHARS",
         "integrations",
         "Largest chunk the ingest tool cuts, in characters.",

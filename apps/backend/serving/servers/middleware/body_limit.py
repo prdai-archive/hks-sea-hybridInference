@@ -85,7 +85,7 @@ CONTROL_PREFIXES: tuple[tuple[str, int], ...] = (
 )
 
 #: Control routes outside those prefixes, matched exactly.
-CONTROL_PATHS: frozenset[str] = frozenset({"/v1/batch_webhook"})
+CONTROL_PATHS: frozenset[str] = frozenset({"/v1/batch_webhook", "/v1/docs/mcp"})
 
 #: Control routes that legitimately take a large body and read it only once the
 #: caller is authenticated, so they keep the general limit: a configuration
