@@ -1,0 +1,134 @@
+{
+ "config": {
+  "before": {
+   "scrollWidth": 1833,
+   "clientWidth": 1280,
+   "url": "http://localhost:13072/dashboard/admin/configuration"
+  },
+  "after": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13071/dashboard/admin/configuration"
+  }
+ },
+ "switches": {
+  "before": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13072/dashboard/admin/settings"
+  },
+  "after": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13071/dashboard/admin/settings"
+  }
+ },
+ "requests": {
+  "before": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13072/dashboard/admin/requests"
+  },
+  "after": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13071/dashboard/admin/requests"
+  }
+ },
+ "users": {
+  "before": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13072/dashboard/admin/users"
+  },
+  "after": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13071/dashboard/admin/users"
+  }
+ },
+ "routing": {
+  "before": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13072/dashboard/admin/routing"
+  },
+  "after": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13071/dashboard/admin/routing"
+  }
+ },
+ "analytics": {
+  "before": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13072/dashboard/admin/analytics"
+  },
+  "after": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13071/dashboard/admin/analytics"
+  }
+ },
+ "dashboard": {
+  "before": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13072/dashboard"
+  },
+  "after": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13071/dashboard"
+  }
+ },
+ "playground": {
+  "before": {
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "url": "http://localhost:13072/dashboard/playground"
+  },
+  "after": {
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "url": "http://localhost:13071/dashboard/playground"
+  }
+ },
+ "login": {
+  "before": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13072/login"
+  },
+  "after": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13071/login"
+  }
+ },
+ "landing": {
+  "before": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13072/"
+  },
+  "after": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13071/"
+  }
+ },
+ "signup": {
+  "before": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13072/signup"
+  },
+  "after": {
+   "scrollWidth": 1280,
+   "clientWidth": 1280,
+   "url": "http://localhost:13071/signup"
+  }
+ }
+}
