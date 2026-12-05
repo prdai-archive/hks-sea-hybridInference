@@ -28,8 +28,11 @@ release = "0.1.0"
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "_ext"))
+
 extensions = [
     "myst_parser",  # Support for Markdown files
+    "llms_txt",  # llms.txt, llms-full.txt and per-page Markdown (see _ext/llms_txt.py)
 ]
 
 # MyST parser configuration
@@ -131,6 +134,15 @@ html_css_files = [
 # The root language is the first declared one; the switcher needs it to know
 # whether the page it is rendering sits at the site root or one level down.
 _root_language = _languages[0]["code"] if _languages else language
+
+# Translated trees would only repeat the English Markdown sources, so only the
+# root-language build publishes llms.txt.
+llms_txt_language = _root_language
+llms_txt_summary = (
+    "HybridInference is an open-source LLM inference gateway: one OpenAI-compatible "
+    "HTTP API in front of self-hosted inference servers (vLLM, SGLang, Ollama) and "
+    "hosted provider APIs, routing each request to the endpoint that serves it."
+)
 
 html_context = {
     "doc_languages": _languages,

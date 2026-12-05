@@ -295,6 +295,12 @@ links, and checks that no translation has fallen back to English. `make docs`
 builds the site alone. Add a new page to `docs/developer/index.rst`; an orphan
 page is a warning, and warnings fail the build.
 
+The build also publishes an [llms.txt](https://llmstxt.org) index for language
+models at the site root, `llms-full.txt` with every page's Markdown in one
+file, and each page's Markdown source next to its HTML (`routing.md` beside
+`routing.html`). `docs/developer/_ext/llms_txt.py` writes them from the root
+toctree, so a page listed there needs nothing more.
+
 ### Writing a page
 
 Most readers arrive from a search or the sidebar with one task in mind:
